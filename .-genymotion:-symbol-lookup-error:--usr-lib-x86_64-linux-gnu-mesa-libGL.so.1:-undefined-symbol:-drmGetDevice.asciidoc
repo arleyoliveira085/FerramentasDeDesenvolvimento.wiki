@@ -1,3 +1,11 @@
+----------------------------------------------------------------------------------------------------------------
+##############################################################################################################
+#Essa situação é temporária,pois pelo menos depois de fazer isso será necessário entra na pasta do programa   #
+#e depois se logar como root, em seguida excutar o comando ./genymotion                                       #
+##############################################################################################################
+----------------------------------------------------------------------------------------------------------------
+
+
 Genymotion não está funcionando
 
 De repente Genymotion parou de funcionar. Agora não consigo reinstalá-lo. Está mostrando um erro. 
