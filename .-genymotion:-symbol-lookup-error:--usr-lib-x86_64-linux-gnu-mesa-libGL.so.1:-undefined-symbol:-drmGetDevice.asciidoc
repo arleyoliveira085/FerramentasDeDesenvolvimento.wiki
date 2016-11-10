@@ -1,0 +1,16 @@
+Genymotion não está funcionando
+
+De repente Genymotion parou de funcionar. Agora não consigo reinstalá-lo. Está mostrando um erro. 
+
+------------------------------------------------------------------------------------------------------
+./genymotion: symbol lookup error: /usr/lib/x86_64-linux-gnu/mesa/libGL.so.1: undefined symbol: drmGetDevice
+
+------------------------------------------------------------------------------------------------------
+
+Solução: Vá para o diretório onde você instalou o genymotion e remova o libdrm.so.2
+
+Vá no :  /opt/genymobile/genymotion
+
+ digite" sudo rm libdrm.so.2
+
+depois execute: ./genymotion e espero o programa abrir.
